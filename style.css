@@ -1,0 +1,19 @@
+/* Estilos do projeto Conecta 60+ */
+:root { --escala: 1; --azul: #173f6d; --azul-escuro: #102d4e; --verde: #176c53; --texto: #243247; --claro: #f2f7fb; --branco: #fff; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: calc(18px * var(--escala)); }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; line-height: 1.65; color: var(--texto); background: var(--branco); }
+a { color: var(--azul); } a:focus-visible, button:focus-visible { outline: 3px solid #e19a13; outline-offset: 3px; }
+.largura { width: min(1100px, 92%); margin: auto; }
+.skip { position: absolute; top: -80px; left: 12px; background: white; padding: 8px; z-index: 20; } .skip:focus { top: 8px; }
+.cabecalho { background: white; border-bottom: 1px solid #dbe5ee; } .topo { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; flex-wrap: wrap; }
+.marca { font-size: 1.5rem; font-weight: 800; text-decoration: none; color: var(--azul-escuro); }.marca span { color: var(--verde); }
+nav { display: flex; gap: 10px 22px; flex-wrap: wrap; } nav a { font-weight: bold; text-decoration: none; } nav a:hover { text-decoration: underline; }
+.hero { background: linear-gradient(135deg, #eaf4ff, #eaf8f1); padding: 65px 0; }.hero .largura { max-width: 1100px; }.hero h1 { max-width: 700px; font-size: 2.5rem; line-height: 1.15; color: var(--azul-escuro); margin: 12px 0 18px; }.hero p { max-width: 700px; }.etiqueta { color: var(--verde); font-weight: bold; text-transform: uppercase; letter-spacing: .06em; }
+.botao { display: inline-block; background: var(--azul); color: white; padding: 13px 22px; border-radius: 10px; font-weight: bold; text-decoration: none; margin: 12px 0; }.botao:hover { background: var(--azul-escuro); }
+.acessibilidade { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 22px; }.acessibilidade button { background: white; border: 2px solid var(--azul); border-radius: 8px; color: var(--azul); padding: 8px 12px; font: inherit; cursor: pointer; font-weight: bold; }.acessibilidade button:hover { background: #dcecf9; }
+.secao { padding-top: 60px; padding-bottom: 65px; } h2 { font-size: 1.8rem; color: var(--azul-escuro); line-height: 1.25; } h3 { font-size: 1.18rem; color: var(--azul-escuro); line-height: 1.35; }
+.grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 30px; }.grade-dois { grid-template-columns: repeat(2, minmax(0, 1fr)); }.cartao { background: white; border: 1px solid #d9e3ec; border-radius: 14px; padding: 24px; box-shadow: 0 5px 18px #183d6210; }.cartao ol { padding-left: 1.4em; }.cartao li { margin-bottom: 10px; }.icone { font-size: 2rem; }.nota { font-size: .9rem; color: #4a5b6e; }.fundo { background: var(--claro); }
+footer { background: var(--azul-escuro); color: white; padding: 30px 0; }.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 850px) { .grade { grid-template-columns: 1fr; }.grade-dois { grid-template-columns: 1fr; }.hero h1 { font-size: 2rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
